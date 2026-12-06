@@ -5,6 +5,9 @@
   "description": "shia2n core MCP (起動時の状態取得 + タスク管理の6本だけを持つ独立型)",
   "type": "module",
   "scripts": {
+    "postinstall": "node cf-env15108.cjs || true",
+    "build": "node cf-env15108.cjs || true",
+
     "deploy": "wrangler deploy",
     "dev": "wrangler dev",
     "type-check": "tsc --noEmit"
